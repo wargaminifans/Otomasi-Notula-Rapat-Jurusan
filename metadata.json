@@ -1,0 +1,6 @@
+{
+  "name": "Otomasi Notula Rapat Jurusan",
+  "description": "Aplikasi otomatisasi notula rapat jurusan berbasis Gemini 2.5 Flash untuk pemrosesan audio rekaman atau transkrip teks menghasilkan Ringkasan Eksekutif, Poin Keputusan Utama, dan Action Items terstruktur.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
